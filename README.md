@@ -149,6 +149,7 @@ Per-IP rate limit on `/mcp`: `120 requests/min`, `5,000 requests/day` (unauthent
 - Hugging Face Dataset: [ChinaMedicalCare/china-medical-benchmarks-2026](https://huggingface.co/datasets/ChinaMedicalCare/china-medical-benchmarks-2026)
 - Zotero Public Regulatory Group: [ChinaMedicalCare Public Bibliography (#6803720)](https://www.zotero.org/groups/6803720/chinamedicalcare)
 - Glama MCP Listing: [ChinaMedicalCare/chinamedical-mcp](https://glama.ai/mcp/servers/ChinaMedicalCare/chinamedical-mcp)
+- Official MCP Registry: [care.chinamedical/mcp v1.0.0](https://registry.modelcontextprotocol.io/v0.1/servers/care.chinamedical%2Fmcp/versions/latest)
 
 ## License
 
