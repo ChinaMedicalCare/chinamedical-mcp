@@ -1,0 +1,11 @@
+{
+  "name": "chinamedical",
+  "version": "1.0.0",
+  "description": "Read-only China healthcare coordination guide, 40 verified Grade 3A partner hospitals, 2026 4-tier cost benchmarks, and oncology dossier checklists.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "chinamedical": {
+      "httpUrl": "https://www.chinamedical.care/mcp"
+    }
+  }
+}

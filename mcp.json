@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "chinamedical": {
+      "url": "https://www.chinamedical.care/mcp"
+    },
+    "chinamedical-stdio": {
+      "command": "npx",
+      "args": ["-y", "@chinamedical/mcp"]
+    }
+  }
+}

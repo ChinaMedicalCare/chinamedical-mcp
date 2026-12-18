@@ -1,0 +1,39 @@
+{
+  "name": "@chinamedical/mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency stdio-to-Streamable-HTTP bridge for the read-only China Medical Care MCP server (40 verified Grade 3A partner hospitals, 2026 4-tier cost benchmarks, 62-chapter patient guide).",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "chinamedical-mcp": "./bin/cli.js"
+  },
+  "files": [
+    "bin/cli.js",
+    "README.md",
+    "LICENSE",
+    "server.json",
+    "mcp.json",
+    "glama.json"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "healthcare",
+    "medical-tourism",
+    "china",
+    "oncology",
+    "hospital-costs"
+  ],
+  "homepage": "https://www.chinamedical.care/developers",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ChinaMedicalCare/chinamedical-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ChinaMedicalCare/chinamedical-mcp/issues"
+  },
+  "author": "China Medical Care <care@chinamedical.care>"
+}

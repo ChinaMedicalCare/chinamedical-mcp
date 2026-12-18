@@ -1,0 +1,30 @@
+{
+  "name": "chinamedical",
+  "version": "1.0.0",
+  "description": "Cross-border medical coordination in China: 40 verified Grade 3A partner hospitals, 7 joint precision tumour wards, 2026 4-tier fee benchmarks, and the 62-chapter patient guide.",
+  "author": {
+    "name": "China Medical Care",
+    "email": "care@chinamedical.care",
+    "url": "https://www.chinamedical.care"
+  },
+  "homepage": "https://www.chinamedical.care/developers",
+  "repository": "https://github.com/ChinaMedicalCare/chinamedical-mcp",
+  "license": "MIT",
+  "keywords": [
+    "healthcare",
+    "china",
+    "medical-tourism",
+    "oncology",
+    "hospitals",
+    "mcp"
+  ],
+  "mcpServers": {
+    "chinamedical": {
+      "type": "http",
+      "url": "https://www.chinamedical.care/mcp"
+    }
+  },
+  "skills": [
+    "./skills/chinamedical"
+  ]
+}
