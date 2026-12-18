@@ -144,7 +144,7 @@ Per-IP rate limit on `/mcp`: `120 requests/min`, `5,000 requests/day` (unauthent
 
 - Open Data Hub & Errata Policy: https://www.chinamedical.care/open-data
 - Dataset Repository (`CC-BY-4.0`): `https://github.com/ChinaMedicalCare/china-medical-benchmarks-2026`
-- Zenodo DOI: `Pending release confirmation (will be linked on https://www.chinamedical.care/open-data)`
+- Zenodo DOI: [10.5281/zenodo.25366919](https://doi.org/10.5281/zenodo.25366919)
 - Figshare DOI: `Pending release confirmation (will be linked on https://www.chinamedical.care/open-data)`
 - Zotero Public Regulatory Group: `Pending group publication (linked on https://www.chinamedical.care/open-data)`
 
