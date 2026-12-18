@@ -147,7 +147,8 @@ Per-IP rate limit on `/mcp`: `120 requests/min`, `5,000 requests/day` (unauthent
 - Zenodo DOI: [10.5281/zenodo.25366919](https://doi.org/10.5281/zenodo.25366919)
 - Figshare DOI: [10.6084/m9.figshare.35384425](https://doi.org/10.6084/m9.figshare.35384425)
 - Hugging Face Dataset: [ChinaMedicalCare/china-medical-benchmarks-2026](https://huggingface.co/datasets/ChinaMedicalCare/china-medical-benchmarks-2026)
-- Zotero Public Regulatory Group: `Pending group publication (linked on https://www.chinamedical.care/open-data)`
+- Zotero Public Regulatory Group: [ChinaMedicalCare Public Bibliography (#6803720)](https://www.zotero.org/groups/6803720/chinamedicalcare)
+- Glama MCP Listing: [ChinaMedicalCare/chinamedical-mcp](https://glama.ai/mcp/servers/ChinaMedicalCare/chinamedical-mcp)
 
 ## License
 
