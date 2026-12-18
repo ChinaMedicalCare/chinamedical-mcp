@@ -1,8 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "care.chinamedical/mcp",
-  "description": "Read-only MCP server exposing 40 verified Chinese Grade 3A partner hospitals, 2026 4-tier medical fee benchmarks, oncology dossier checklists, and the 62-chapter Treating in China guide.",
-  "status": "active",
+  "title": "China Medical Care",
+  "description": "China 3A hospitals, 2026 cost benchmarks, oncology checklists & Treating in China patient guide.",
+  "websiteUrl": "https://www.chinamedical.care/developers",
   "repository": {
     "url": "https://github.com/ChinaMedicalCare/chinamedical-mcp",
     "source": "github"
@@ -12,16 +13,6 @@
     {
       "type": "streamable-http",
       "url": "https://www.chinamedical.care/mcp"
-    }
-  ],
-  "packages": [
-    {
-      "registryType": "npm",
-      "identifier": "@chinamedical/mcp",
-      "version": "1.0.0",
-      "transport": {
-        "type": "stdio"
-      }
     }
   ]
 }
