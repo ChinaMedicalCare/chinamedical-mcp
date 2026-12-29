@@ -2,7 +2,7 @@
   "name": "@chinamedical/mcp",
   "mcpName": "care.chinamedical/mcp",
   "version": "1.0.0",
-  "description": "Zero-dependency stdio-to-Streamable-HTTP bridge for the read-only China Medical Care MCP server (110 verified Grade 3A partner hospitals, 2026 4-tier cost benchmarks, 62-chapter patient guide).",
+  "description": "Zero-dependency stdio-to-Streamable-HTTP bridge for the read-only China Medical Care MCP server (133 verified Grade 3A partner hospitals, 2026 4-tier cost benchmarks, 62-chapter patient guide).",
   "license": "MIT",
   "type": "module",
   "bin": {
