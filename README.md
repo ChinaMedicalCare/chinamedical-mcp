@@ -73,7 +73,7 @@ node bin/cli.js
 | Patient Tools Hub | https://www.chinamedical.care/tools | Interactive pre-travel preparation utilities |
 | Dossier Readiness Checker | https://www.chinamedical.care/tools/dossier-checklist | Pathology/DICOM/tissue readiness checklists |
 | 4-Tier Medical Cost Estimator | https://www.chinamedical.care/tools/cost-estimator | Multi-currency 2026 benchmark cost comparison |
-| Hospital Taxi & Triage Cards | https://www.chinamedical.care/tools/taxi-cards | Offline bilingual cards for 40+ hospitals & inpatient communication |
+| Hospital Taxi & Triage Cards | https://www.chinamedical.care/tools/taxi-cards | Offline bilingual cards for 133+ hospitals & inpatient communication |
 | Open Data & Provenance | https://www.chinamedical.care/open-data | CC-BY-4.0 datasets, primary gov.cn sources & errata SLA |
 | MCP Developer Documentation | https://www.chinamedical.care/developers | Endpoint schema, client setup & rate-limit details |
 | About & Fee Transparency | https://www.chinamedical.care/about | Coordination role boundaries & dual-sided fee disclosures |
