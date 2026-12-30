@@ -1,6 +1,6 @@
 # China Medical Care MCP (`chinamedical-mcp`)
 
-Read-only, zero-auth MCP server and stdio bridge giving AI assistants verified, source-linked access to **133 Grade 3A partner hospitals across China** (including **7 joint precision tumour wards**), **2026 4-tier public vs. VIP/international/private fee benchmarks**, **oncology dossier checklists**, **precision oncology tumour-model platforms**, and the complete 62-chapter field manual ***Treating in China***.
+Read-only, zero-auth MCP server and stdio bridge giving AI assistants verified, source-linked access to **139 Grade 3A partner hospitals across China** (including **7 joint precision tumour wards**), **2026 4-tier public vs. VIP/international/private fee benchmarks**, **oncology dossier checklists**, **precision oncology tumour-model platforms**, and the complete 62-chapter field manual ***Treating in China***.
 
 Operated by **China Medical Care (中国医疗关怀)** · 深圳市临研科技有限公司 (Unified Social Credit Code: `91440300MA5HFBU8XB`) · `care@chinamedical.care` · WhatsApp `+86 185 8952 6173`.
 
@@ -59,7 +59,7 @@ node bin/cli.js
 | Precision Medicine | https://www.chinamedical.care/precision-medicine | Ex-vivo/in-vivo tumour models, MDT review & CAR-T pathways |
 | Medical Tourism | https://www.chinamedical.care/health-check-tour | Screening, orthopaedics, dental, rehabilitation & travel coordination |
 | TCM Wellness | https://www.chinamedical.care/tcm-wellness | Acupuncture, herbal formulas & supportive conditioning |
-| Partner Hospitals (133) | https://www.chinamedical.care/hospitals | Verified directory of 133 Grade 3A hospitals (7 joint precision wards) |
+| Partner Hospitals (139) | https://www.chinamedical.care/hospitals | Verified directory of 139 Grade 3A hospitals (7 joint precision wards) |
 | Treatment Guides Hub | https://www.chinamedical.care/guide | Patient preparation guides across EN / ZH / AR / RU |
 | Official Insurance Prices 2026 | https://www.chinamedical.care/guide/china-medical-insurance-prices | NHC/NHSA/municipal Grade 3 standard fee ceilings (BJ/SH/GZ/SZ) |
 | 4-Tier Hospital Costs Guide | https://www.chinamedical.care/guide/hospital-costs-china | Public standard vs. VIP, international wings & private hospitals |
@@ -73,7 +73,7 @@ node bin/cli.js
 | Patient Tools Hub | https://www.chinamedical.care/tools | Interactive pre-travel preparation utilities |
 | Dossier Readiness Checker | https://www.chinamedical.care/tools/dossier-checklist | Pathology/DICOM/tissue readiness checklists |
 | 4-Tier Medical Cost Estimator | https://www.chinamedical.care/tools/cost-estimator | Multi-currency 2026 benchmark cost comparison |
-| Hospital Taxi & Triage Cards | https://www.chinamedical.care/tools/taxi-cards | Offline bilingual cards for 133+ hospitals & inpatient communication |
+| Hospital Taxi & Triage Cards | https://www.chinamedical.care/tools/taxi-cards | Offline bilingual cards for 139+ hospitals & inpatient communication |
 | Open Data & Provenance | https://www.chinamedical.care/open-data | CC-BY-4.0 datasets, primary gov.cn sources & errata SLA |
 | MCP Developer Documentation | https://www.chinamedical.care/developers | Endpoint schema, client setup & rate-limit details |
 | About & Fee Transparency | https://www.chinamedical.care/about | Coordination role boundaries & dual-sided fee disclosures |
@@ -120,7 +120,7 @@ node bin/cli.js
 
 ## 4. Exposed Read-Only MCP Tools (15 Tools)
 
-- **`lookup_partner_hospitals`**: Filter 133 verified Grade 3A partner hospitals (and 7 joint precision tumour wards) by `city`, `specialty`, `has_precision_ward`, `region`, `limit`.
+- **`lookup_partner_hospitals`**: Filter 139 verified Grade 3A partner hospitals (and 7 joint precision tumour wards) by `city`, `specialty`, `has_precision_ward`, `region`, `limit`.
 - **`estimate_china_4tier_medical_cost`**: Query 2026 4-tier public/VIP/IMC/private fee benchmarks by `procedure`, `category`, `city`.
 - **`get_oncology_dossier_checklist`**: Fetch preparation checklists for `precision_oncology`, `mdt` (`mdt_second_opinion`), `cart` (`cart_therapy`), `medical_tourism`.
 - **`get_precision_oncology_platforms`**: Inspect the 4 ex-vivo / in-vivo precision tumour model platforms.
